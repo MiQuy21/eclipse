@@ -1,0 +1,6 @@
+{
+  "name": "ECLIPSE: SONG OF ETERNITY",
+  "description": "Game nhập vai hành động 2D phong cách anime giả tưởng khám phá thế giới Elyndra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

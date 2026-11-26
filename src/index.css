@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #070b16;
+    font-family: var(--font-sans);
+    user-select: none;
+  }
+
+  canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle fantasy scrollbar for modals */
+.fantasy-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.fantasy-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+.fantasy-scroll::-webkit-scrollbar-thumb {
+  background: rgba(180, 145, 78, 0.45);
+  border-radius: 3px;
+}
+
+.fantasy-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 95, 0.7);
+}
